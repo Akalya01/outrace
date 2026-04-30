@@ -1,0 +1,13 @@
+﻿/* High Contrast Midnight Style for Map Tiles */
+.dark-map-tiles {
+  filter: brightness(0.6) contrast(3) saturate(1.2) !important;
+}
+
+.leaflet-container .dark-map-tiles {
+  filter: brightness(0.6) contrast(3) saturate(1.2) !important;
+}
+
+/* Theme Switcher Active State */
+.map-theme-switcher .theme-btn.active[data-theme='Dark'] {
+    background: #334155;
+}
